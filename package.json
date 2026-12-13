@@ -1,0 +1,21 @@
+{
+  "name": "playwright_project_course1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohsinazmi90/playwright_project_course1.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mohsinazmi90/playwright_project_course1/issues"
+  },
+  "homepage": "https://github.com/mohsinazmi90/playwright_project_course1#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12"
+  }
+}
